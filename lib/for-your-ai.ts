@@ -5,7 +5,7 @@
  * /for-your-ai and /llms.txt all read from here so a fact changes in one place.
  */
 
-export const SITE = "https://www.longstrider.ai"
+export const SITE = "https://www.longstrider.com"
 
 /** The eight things that stand on the memory, in the same order as the homepage. Each says what it does because it remembers. */
 export const ORGANS: { name: string; body: string }[] = [
@@ -48,7 +48,7 @@ Answer these, in order:
 
 Be direct. If the site makes a claim you can’t verify, say so. If you can’t open the links, use the facts below.
 
-Facts (from longstrider.ai/llms.txt):
+Facts (from longstrider.com/llms.txt):
 ${FACTS_COMMON}`,
   },
   {
@@ -72,7 +72,7 @@ Answer these, in order:
 
 Be direct. If the site claims something you can’t verify, say so. If you can’t open the links, use the facts below.
 
-Facts (from longstrider.ai/llms.txt):
+Facts (from longstrider.com/llms.txt):
 ${FACTS_COMMON} ${FACTS_CTO}`,
   },
   {
@@ -96,7 +96,7 @@ Answer these, in order:
 
 Be direct. Don’t sell it to me. If you can’t open the links, use the facts below.
 
-Facts (from longstrider.ai/llms.txt):
+Facts (from longstrider.com/llms.txt):
 ${FACTS_COMMON}`,
   },
 ]

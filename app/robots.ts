@@ -19,7 +19,7 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "Google-Extended", disallow: "/" },
       { userAgent: "Bytespider", disallow: "/" },
     ],
-    sitemap: "https://www.longstrider.ai/sitemap.xml",
-    host: "https://www.longstrider.ai",
+    sitemap: "https://www.longstrider.com/sitemap.xml",
+    host: "https://www.longstrider.com",
   }
 }

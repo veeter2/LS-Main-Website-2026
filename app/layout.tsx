@@ -13,7 +13,7 @@ const lora = Lora({
   display: "swap",
 })
 
-const BASE_URL = "https://www.longstrider.ai"
+const BASE_URL = "https://www.longstrider.com"
 const OG_IMAGE = `${BASE_URL}/og-default.jpg`
 const TITLE = "LongStrider · The AI memory your company owns"
 const DESCRIPTION =
