@@ -1,9 +1,9 @@
 # LongStrider Website — Canonical Repo
 
-**This is the live production repo for longstrider.ai.**
+**This is the live production repo for longstrider.com.**
 
 - GitHub: `veeter2/LS-Main-Website-2026`
-- Deployed to: Vercel → https://www.longstrider.ai
+- Deployed to: Vercel → https://www.longstrider.com
 - Owner: Matt Veitch (matt@longstrider.ai)
 - Stack: Next.js (App Router), TypeScript, Tailwind
 

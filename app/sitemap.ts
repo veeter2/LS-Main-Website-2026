@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next"
 
-const BASE = "https://www.longstrider.ai"
+const BASE = "https://www.longstrider.com"
 
 const PAGES: { path: string; priority: number; changeFrequency: "weekly" | "monthly" | "yearly" }[] = [
   { path: "", priority: 1.0, changeFrequency: "weekly" },
