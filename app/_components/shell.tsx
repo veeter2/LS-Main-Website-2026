@@ -13,6 +13,7 @@ const NAV = [
   { label: "Security", href: "/security" },
   { label: "Own it", href: "/own-it" },
   { label: "Company", href: "/company" },
+  { label: "Blog", href: "/blog" },
 ]
 
 /**

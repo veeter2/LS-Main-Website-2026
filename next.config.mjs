@@ -29,7 +29,6 @@ const nextConfig = {
       r("/field-notes", "/"),
       r("/field-notes/:path*", "/"),
       r("/case-studies", "/industries"),
-      r("/blog", "/"),
       r("/labs", "/"),
       r("/archive", "/"),
       r("/cookies", "/privacy"),
