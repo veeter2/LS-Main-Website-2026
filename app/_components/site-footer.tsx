@@ -34,6 +34,7 @@ const COLUMNS = [
     links: [
       { label: "About", href: "/company" },
       { label: "What we believe", href: "/manifesto" },
+      { label: "Blog", href: "/blog" },
       { label: "Contact", href: "mailto:hello@longstrider.ai" },
       { label: "Privacy", href: "/privacy" },
       { label: "Terms", href: "/terms" },
