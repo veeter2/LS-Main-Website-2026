@@ -4,6 +4,7 @@ import { Lora } from "next/font/google"
 import "./site.css"
 import { ConceptShell } from "./_components/shell"
 import { PAPER } from "@/lib/page-meta"
+import { Analytics } from "@vercel/analytics/next"
 
 const lora = Lora({
   subsets: ["latin"],
@@ -138,6 +139,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <ConceptShell>{children}</ConceptShell>
+        <Analytics />
       </body>
     </html>
   )
